@@ -1,0 +1,17 @@
+{
+  "name": "Union Path · EUK lessons",
+  "short_name": "Union Path",
+  "description": "Short daily lessons for the EUK test of the EPSO AD5 competition: EU history and the European Commission.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f6fd",
+  "theme_color": "#1f3b9c",
+  "lang": "en",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
