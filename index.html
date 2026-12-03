@@ -256,6 +256,61 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .rev p{margin:6px 0 0;font-size:15px}
 .rev .mine{color:var(--muted)}
 .score{font-family:var(--font-display);font-weight:900;font-size:54px;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
+/* captions, facts, question review */
+.cap{display:block;clear:both;font-size:13px;color:var(--muted);margin-top:8px}
+.mem .cap{clear:none;margin-top:4px}
+.fact{background:var(--surface);border:2px solid var(--line);border-left:6px solid var(--gold);border-radius:var(--r);padding:16px}
+.fact small{display:block;font-weight:700;color:var(--accent);font-size:13px;margin-bottom:6px}
+.fact p{margin:0;font-size:17px}
+.qv{background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:10px;font-size:15px}
+.qv .id{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.qv .wk{border:1.5px solid var(--flame);color:var(--flame);border-radius:6px;padding:0 5px;font-family:var(--font-text);font-weight:700;font-size:11px}
+.qv b.q{display:block;margin:4px 0 6px;font-size:16px}
+.qv ol{margin:0 0 6px;padding:0;list-style:none}
+.qv li{padding:2px 0}
+.qv li.ok{font-weight:700;color:var(--good)}
+.qv p{margin:4px 0 0;color:var(--muted);font-size:14px}
+.cxh{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.mini{border:2px solid var(--line);background:var(--surface);color:var(--accent);border-radius:10px;padding:5px 10px;font-family:var(--font-display);font-weight:800;font-size:13px;cursor:pointer;flex:none}
+.copybox{width:100%;min-height:42vh;border:2px solid var(--line);border-radius:12px;background:var(--surface2);color:var(--ink);font:13px/1.45 ui-monospace,Menlo,Consolas,monospace;padding:10px;resize:vertical}
+.seg.inl{order:0;flex:none;margin:10px 0 4px}
+/* exam: black and white */
+.bw{--bg:#000;--surface:#000;--surface2:#151515;--ink:#fff;--muted:#b8b8b8;--line:#4a4a4a;--accent:#fff;--blue:#fff;--blue-ink:#000;--blue-deep:#7a7a7a;--good:#fff;--good-bg:#000;--good-deep:#7a7a7a;--bad:#fff;--bad-bg:#000;--bad-deep:#7a7a7a;--lock:#2a2a2a;--lock-deep:#1a1a1a;--lock-ink:#777;--gold:#fff;--flame:#fff;color-scheme:dark;background:#000;color:#fff}
+.bw .p{background:#000;border:1px solid #444;border-bottom:0}
+.bw .btn.good,.bw .btn.danger{background:#fff;color:#000;box-shadow:0 4px 0 #7a7a7a}
+.bw .btn.ghost{background:#000;color:#fff;border-color:#666;box-shadow:0 4px 0 #333}
+.bw .lfoot{background:#000;border-top-color:#333}
+.bw .opt{box-shadow:none;border-color:#555}
+.bw .opt[aria-pressed="true"]{background:#fff;color:#000;border-color:#fff;box-shadow:none}
+.bw .opt[aria-pressed="true"] .n{border-color:#000;color:#000}
+.bw .card,.bw .rev{background:#000;border-color:#444}
+.bw .bar i{background:#fff!important}
+.xhead{display:flex;align-items:center;gap:10px;padding-block:10px 6px}
+.xtitle{flex:1;min-width:0;font-family:var(--font-display);font-weight:900;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.xbar{display:flex;gap:6px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none}
+.xbar::-webkit-scrollbar{display:none}
+.xbar button{flex:none;min-width:38px;height:38px;border-radius:9px;border:2px solid #555;background:#000;color:#bbb;font-family:var(--font-display);font-weight:900;font-size:14px;cursor:pointer;position:relative;padding:0 6px}
+.xbar button.ans{background:#fff;color:#000;border-color:#fff}
+.xbar button.now{outline:3px solid #fff;outline-offset:2px}
+.xbar button.fl::after{content:"";position:absolute;top:3px;right:3px;width:7px;height:7px;border-radius:50%;background:#000;border:1.5px solid #fff}
+.xbar button.ok{background:#fff;color:#000;border-color:#fff} .xbar button.ko{background:#000;color:#fff;border-color:#fff;text-decoration:line-through}
+.xrow{display:flex;gap:8px;align-items:stretch}
+.xrow .opt{flex:1}
+.xrow .opt.struck{opacity:.45}
+.xrow .opt.struck span:last-child{text-decoration:line-through}
+.xs{flex:none;width:48px;border:2px solid #555;background:#000;color:#bbb;border-radius:14px;font-size:20px;font-weight:700;cursor:pointer}
+.xs[aria-pressed="true"]{background:#fff;color:#000;border-color:#fff}
+.verdict{display:inline-block;margin-top:10px;border:2px solid #fff;border-radius:10px;padding:4px 14px;font-family:var(--font-display);font-weight:900;font-size:18px;letter-spacing:.08em}
+.verdict.pass{background:#fff;color:#000}
+.xbtns{display:flex;flex-direction:column;gap:10px;margin:16px 0}
+.mode{margin-top:12px}
+.mode h3{margin:0;font-family:var(--font-display);font-weight:900;font-size:18px}
+.mode .meta{font-size:13.5px;color:var(--muted);margin:2px 0 10px}
+.mode .row2{display:flex;gap:10px;align-items:center;margin-top:12px}
+.anl h3{font-family:var(--font-display);font-weight:900;font-size:17px;margin:18px 0 6px}
+.anl ul{margin:0;padding-left:18px} .anl li{margin:4px 0}
+.unitrow{display:flex;gap:8px;align-items:center;justify-content:space-between;border-bottom:1px solid #333;padding:8px 0}
+.unitrow span{flex:1;min-width:0;font-size:15px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 
@@ -274,6 +329,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 <script src="content.js"></script>
 <script src="map.js"></script>
+<script src="bank-euk.js"></script>
+<script src="bank-digcomp.js"></script>
 <script>
 (function(){
 'use strict';
@@ -297,7 +354,7 @@ const UNIT_COLORS=['#1f3b9c','#0e7490','#6d3fc0','#b45309','#be123c','#047857','
 
 /* ---------- storage ---------- */
 const KEY='union-path-v1';
-function fresh(){return {part:0,xp:0,streak:{count:0,last:''},done:{},sound:true,stats:{lessons:0,answers:0,correct:0}};}
+function fresh(){return {part:0,xp:0,streak:{count:0,last:''},done:{},sound:true,stats:{lessons:0,answers:0,correct:0},qh:{},xhist:[],xhub:'euk',xch:{},xqt:true,cxv:'mem'};}
 let st=fresh();
 try{const r=localStorage.getItem(KEY);if(r)st=Object.assign(fresh(),JSON.parse(r));}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}}
@@ -325,6 +382,52 @@ const realName=ph=>PHOTO_SRC[ph].replace(/_\([^)]*\)$/,'').replace(/_/g,' ');
 PARTS.forEach((p,pi)=>p.ch.forEach(c=>[...c.west,...c.east].forEach(n=>{if(n.ph&&PEOPLE.has(n.ph)){const nm=realName(n.ph);if(!PERSON[n.m])PERSON[n.m]={name:nm,ph:n.ph};if(!PERSONS[pi].some(x=>x.ph===n.ph))PERSONS[pi].push({name:nm,ph:n.ph});}})));
 function pool(m,need){let p=PARTS[m.part].ch[m.ch].mems.filter(x=>x.id!==m.id);if(p.length<need)p=p.concat(shuffle(partMems(m.part).filter(x=>x.id!==m.id&&!p.includes(x))));return p;}
 const img=(ph,cls,alt)=>ph?`<img class="${cls} ${phClass(ph)}" src="${phUrl(ph)}" alt="${esc(alt||'')}">`:'';
+/* portrait caption: names the person shown on a memory card */
+const capOf=m=>{const ph=MEMPH[m.id];return ph&&PEOPLE.has(ph)&&PHOTO_SRC[ph]?`<span class="cap">Pictured: ${esc(realName(ph))}</span>`:'';};
+
+/* ---------- acronyms: spelled out at first use in lesson text (never in questions, options or the exam) ---------- */
+const ACR={ACER:'Agency for the Cooperation of Energy Regulators',AFSJ:'Area of Freedom, Security and Justice',AI:'artificial intelligence',ALDE:'Alliance of Liberals and Democrats for Europe',APP:'Asset Purchase Programme',
+ BEREC:'Body of European Regulators for Electronic Communications',CAP:'Common Agricultural Policy',CARD:'Coordinated Annual Review on Defence',CBAM:'Carbon Border Adjustment Mechanism',CEAS:'Common European Asylum System',CEPOL:'European Union Agency for Law Enforcement Training',
+ CFSP:'Common Foreign and Security Policy',CJEU:'Court of Justice of the European Union',CoR:'European Committee of the Regions',COREPER:'Committee of Permanent Representatives',CPVO:'Community Plant Variety Office',CSDP:'Common Security and Defence Policy',
+ DESI:'Digital Economy and Society Index',DG:'Directorate-General',DMA:'Digital Markets Act',DPO:'Data Protection Officer',DSA:'Digital Services Act',EAFRD:'European Agricultural Fund for Rural Development',EAGF:'European Agricultural Guarantee Fund',
+ EASA:'European Union Aviation Safety Agency',EAW:'European Arrest Warrant',EBA:'European Banking Authority',ECA:'European Court of Auditors',ECB:'European Central Bank',ECDC:'European Centre for Disease Prevention and Control',ECHA:'European Chemicals Agency',
+ ECHR:'European Convention on Human Rights',ECI:'European Citizens’ Initiative',ECJ:'European Court of Justice',ECR:'European Conservatives and Reformists',ECSC:'European Coal and Steel Community',ECtHR:'European Court of Human Rights',
+ EDA:'European Defence Agency',EDP:'Excessive Deficit Procedure',EDPS:'European Data Protection Supervisor',EEA:'European Economic Area',EEAS:'European External Action Service',EEC:'European Economic Community',EES:'Entry/Exit System',
+ EESC:'European Economic and Social Committee',EFCA:'European Fisheries Control Agency',EFSA:'European Food Safety Authority',EFSF:'European Financial Stability Facility',EFTA:'European Free Trade Association',EGF:'European Globalisation Adjustment Fund',
+ EIB:'European Investment Bank',EIF:'European Investment Fund',EIGE:'European Institute for Gender Equality',EIOPA:'European Insurance and Occupational Pensions Authority',ELA:'European Labour Authority',EMA:'European Medicines Agency',
+ EMCDDA:'European Monitoring Centre for Drugs and Drug Addiction',EMFAF:'European Maritime, Fisheries and Aquaculture Fund',EMS:'European Monetary System',EMSA:'European Maritime Safety Agency',EMU:'Economic and Monetary Union',ENISA:'European Union Agency for Cybersecurity',
+ EP:'European Parliament',EPF:'European Peace Facility',EPP:'European People’s Party',EPPO:'European Public Prosecutor’s Office',EPSO:'European Personnel Selection Office',ERA:'European Union Agency for Railways',ERDF:'European Regional Development Fund',
+ ESA:'European Space Agency',ESCB:'European System of Central Banks',ESF:'European Social Fund',ESM:'European Stability Mechanism',ESMA:'European Securities and Markets Authority',ESRB:'European Systemic Risk Board',ETF:'European Training Foundation',
+ ETIAS:'European Travel Information and Authorisation System',ETS:'Emissions Trading System',EUAA:'European Union Agency for Asylum',EUCO:'European Council',EUDA:'European Union Drugs Agency',EUIPO:'European Union Intellectual Property Office',
+ EUISS:'European Union Institute for Security Studies',EUSPA:'European Union Agency for the Space Programme',EUSR:'EU Special Representative',FRA:'European Union Agency for Fundamental Rights',GDP:'gross domestic product',GDPR:'General Data Protection Regulation',
+ GNI:'gross national income',GSC:'General Secretariat of the Council',ICC:'International Criminal Court',ICJ:'International Court of Justice',ICT:'information and communication technology',IGC:'Intergovernmental Conference',IMF:'International Monetary Fund',
+ IoT:'Internet of Things',IPA:'Instrument for Pre-accession Assistance',JHA:'Justice and Home Affairs',JRC:'Joint Research Centre',JTF:'Just Transition Fund',MEP:'Member of the European Parliament',MEPs:'Members of the European Parliament',
+ MFF:'Multiannual Financial Framework',MIP:'Macroeconomic Imbalance Procedure',MOOC:'massive open online course',NATO:'North Atlantic Treaty Organization',NDICI:'Neighbourhood, Development and International Cooperation Instrument',
+ NGEU:'NextGenerationEU',NGO:'non-governmental organisation',NGOs:'non-governmental organisations',OECD:'Organisation for Economic Co-operation and Development',OEEC:'Organisation for European Economic Co-operation',OER:'open educational resources',
+ OLAF:'European Anti-Fraud Office',OLP:'ordinary legislative procedure',OMT:'Outright Monetary Transactions',OSCE:'Organization for Security and Co-operation in Europe',PEPP:'Pandemic Emergency Purchase Programme',PESCO:'Permanent Structured Cooperation',
+ PSC:'Political and Security Committee',PSPP:'Public Sector Purchase Programme',QMV:'qualified majority voting',RRF:'Recovery and Resilience Facility',SatCen:'European Union Satellite Centre',SEA:'Single European Act',SGP:'Stability and Growth Pact',
+ SIS:'Schengen Information System',SME:'small or medium-sized enterprise',SMEs:'small and medium-sized enterprises',SRB:'Single Resolution Board',SRM:'Single Resolution Mechanism',SSM:'Single Supervisory Mechanism',SURE:'Support to mitigate Unemployment Risks in an Emergency',
+ TEU:'Treaty on European Union',TFEU:'Treaty on the Functioning of the European Union',TLTRO:'targeted longer-term refinancing operations',VAT:'value added tax',VIS:'Visa Information System',VPN:'virtual private network',WCAG:'Web Content Accessibility Guidelines',WTO:'World Trade Organization'};
+const ACR_PART={8:{EEA:'European Environment Agency'}}; // Part IX: agencies
+const ACR_RE=new RegExp('(^|[^A-Za-z0-9])('+Object.keys(ACR).sort((a,b)=>b.length-a.length).join('|')+')(?![A-Za-z0-9])','g');
+function expandAcr(s,pi){if(!s)return s;const seen=new Set();const over=ACR_PART[pi]||{};const low=String(s).toLowerCase();
+  return String(s).replace(ACR_RE,(all,pre,k,off,str)=>{const full=over[k]||ACR[k];if(seen.has(k))return all;seen.add(k);
+    const after=str.slice(off+all.length);if(/^\s*\(/.test(after)||low.includes(full.toLowerCase()))return all;return pre+k+' ('+full+')';});}
+
+/* ---------- question bank (EU Knowledge and Digital Skills, kept apart) ---------- */
+const TESTS={euk:{key:'euk',name:'EU Knowledge',chName:'Chapter',total:15,src:window.BANK_EUK||[]},dig:{key:'dig',name:'Digital Skills',chName:'Area',total:5,src:window.BANK_DIG||[]}};
+const MODES={euk:{quick:[10,12],chapter:[30,40],weak:[15,20],full:[30,40]},dig:{quick:[10,8],chapter:[40,30],weak:[15,12],full:[40,30]}};
+const QB={},QBM={};
+Object.values(TESTS).forEach(T=>{T.ch=[];T.src.slice().sort((a,b)=>a.chapter-b.chapter).forEach(C=>{const ch={n:C.chapter,title:C.chapter_title,part:C.part,qs:[]};
+  (C.questions||[]).forEach(x=>{const q=Object.assign({},x,{test:T.key,chapter:C.chapter,chTitle:C.chapter_title});QB[q.id]=q;ch.qs.push(q);if(q.mem&&MEM[q.mem])(QBM[q.mem]=QBM[q.mem]||[]).push(q);});
+  if(ch.qs.length)T.ch.push(ch);});});
+const qh=id=>st.qh[id];
+function recQ(id,ok){const h=st.qh[id]||(st.qh[id]={n:0,ok:0,run:0,miss:0});h.n++;if(ok){h.ok++;h.run++;}else{h.run=0;h.miss=1;}h.t=Date.now();}
+const inReview=id=>{const h=st.qh[id];return !!(h&&h.miss&&h.run<2);};
+const qWeight=q=>{const h=st.qh[q.id];return (h?h.n:0)-(h&&h.n?(1-h.ok/h.n)*2:0)+Math.random()*1.5;};
+const pickN=(pool,n)=>pool.slice().sort((a,b)=>qWeight(a)-qWeight(b)).slice(0,Math.max(0,n));
+const TYPE_NAMES={dates:'Dates and periods',treaty:'Treaty attribution',powers:'Who does what (powers)',legal_basis:'Legal basis (articles)',numbers:'Numbers and composition',seats:'Seats and locations',procedure:'Procedure order',acronyms:'Acronyms and names',case_law:'Case law',concept:'Concepts and definitions',policy:'Policies and priorities'};
+const chLabel=q=>TESTS[q.test].chName+' '+q.chapter+' · '+q.chTitle;
 
 /* ---------- exercise builders ---------- */
 function exClaim(m){const q=claimOf(m);if(!q)return null;const opts=shuffle([m,...shuffle(pool(m,3)).slice(0,3)]);
@@ -395,11 +498,26 @@ const sameSet=(a,b)=>a.length===b.length&&a.every(x=>b.includes(x));
 function lessonsFor(pi){const out=[];PARTS[pi].ch.forEach((c,ci)=>{const n=Math.ceil(c.mems.length/4),size=Math.ceil(c.mems.length/n);
   for(let li=0;li<n;li++)out.push({id:pi+'-'+ci+'-'+li,pi,ci,li,kind:'lesson',mems:c.mems.slice(li*size,(li+1)*size)});
   out.push({id:pi+'-'+ci+'-T',pi,ci,kind:'test',mems:c.mems});});return out;}
-function buildItems(L){const items=[];const c=PARTS[L.pi].ch[L.ci];
-  if(L.kind==='lesson'){if(!st.done[L.id])L.mems.forEach(m=>items.push({type:'learn',m}));
-    const ex=[];L.mems.forEach(m=>{const pick=shuffle([exPhoto(m),exDate(m),exDescribe(m),exTF(m)].filter(Boolean));if(pick[0])ex.push(pick[0]);const cl=exClaim(m);if(cl)ex.push(cl);else if(pick[1])ex.push(pick[1]);});
-    const pr=exPairs(L.mems,c.mems);if(pr)ex.push(pr);ex.push(...mapsFor(L.mems));items.push(...shuffle(ex));}
-  else{const ex=c.mems.map(exClaim).filter(Boolean);const o=exOrder(c.mems);if(o)ex.push(o);const p=exPairs(shuffle(c.mems),[]);if(p)ex.push(p);ex.push(...mapsFor(c.mems));
+/* a bank question as a lesson exercise (options shuffled; letters are not shown in lessons) */
+function exBank(q){return {type:'choice',bank:q,m:MEM[q.mem],kicker:'Question',prompt:q.question,opts:['A','B','C','D'].map(l=>({v:l,label:q.options[l]})),ans:q.correct,right:q.options[q.correct]};}
+const LESSON_BANK=10,TEST_BANK=15;
+/* 'New fact' cards: shown before a question whose fact the memory card does not teach, until that question has been answered once */
+function factCards(qs,force){const seen=new Set(),out=[];qs.forEach(q=>{if(q.intro&&!seen.has(q.intro)&&(force||!(st.qh[q.id]&&st.qh[q.id].n))){seen.add(q.intro);out.push({type:'fact',m:MEM[q.mem],text:q.intro});}});return out;}
+function buildItems(L){const items=[];const c=PARTS[L.pi].ch[L.ci];const first=!st.done[L.id];
+  if(L.kind==='lesson'){const bq=L.mems.flatMap(m=>QBM[m.id]||[]);const chosen=pickN(bq,LESSON_BANK);
+    L.mems.forEach(m=>{if(first)items.push({type:'learn',m});items.push(...factCards(chosen.filter(q=>q.mem===m.id),first));});
+    const ex=chosen.map(exBank);
+    if(bq.length){ // the bank carries the lesson; one light extra for variety, 'Spot the lie' only now and then
+      const v=shuffle(L.mems.flatMap(m=>[exPhoto(m),exDate(m),exTF(m)]).filter(Boolean))[0];if(v)ex.push(v);
+      if(Math.random()<.2){const cl=shuffle(L.mems.map(exClaim).filter(Boolean))[0];if(cl)ex.push(cl);}}
+    else{L.mems.forEach(m=>{const pick=shuffle([exPhoto(m),exDate(m),exDescribe(m),exTF(m)].filter(Boolean));if(pick[0])ex.push(pick[0]);
+        const cl=Math.random()<.25&&exClaim(m);if(cl)ex.push(cl);else if(pick[1])ex.push(pick[1]);});
+      const pr=exPairs(L.mems,c.mems);if(pr)ex.push(pr);}
+    ex.push(...mapsFor(L.mems));items.push(...shuffle(ex));}
+  else{const bq=c.mems.flatMap(m=>QBM[m.id]||[]);let ex;
+    if(bq.length){const chosen=pickN(bq,TEST_BANK);items.push(...factCards(chosen,false));ex=chosen.map(exBank);}
+    else{ex=c.mems.map(m=>{const r=Math.random();return (r<.2&&exClaim(m))||(r<.55&&exDate(m))||exDescribe(m);}).filter(Boolean);const p=exPairs(shuffle(c.mems),[]);if(p)ex.push(p);}
+    const o=exOrder(c.mems);if(o)ex.push(o);ex.push(...mapsFor(c.mems));
     const ph=c.mems.map(exPhoto).filter(Boolean);if(ph.length)ex.push(shuffle(ph)[0]);items.push(...shuffle(ex));}
   return items;}
 
@@ -432,8 +550,31 @@ function renderPath(v){const list=lessonsFor(st.part);v.innerHTML='';let curIdx=
   if(curIdx<0){const d=document.createElement('p');d.className='done-all';d.textContent='You have completed every lesson in this part. Tap any stop to practise again.';v.appendChild(d);}
   const curEl=v.querySelector('.stop.cur');if(curEl&&!renderPath.scrolled){renderPath.scrolled=true;setTimeout(()=>curEl.scrollIntoView({block:'center'}),50);}}
 
-function memHTML(m){const ph=MEMPH[m.id];return `<div class="mem">${img(ph,'',m.t)}<div class="b"><span class="y">${esc(m.y)}</span><b>${esc(m.t)}</b><p>${esc(m.d)}</p></div></div>`;}
-function renderCodex(v){v.innerHTML=`<h1 class="sec-h">Codex</h1><p class="note">Every memory in ${esc(PARTS[st.part].title)}, ready to study.</p><input class="search" id="q" type="search" placeholder="Search a name, treaty or year" aria-label="Search memories"><div id="cx"></div><p class="credits" id="cred"></p>`;
+function memHTML(m){const ph=MEMPH[m.id];return `<div class="mem">${img(ph,'',m.t)}<div class="b"><span class="y">${esc(m.y)}</span><b>${esc(m.t)}</b><p>${esc(expandAcr(m.d,m.part))}</p>${capOf(m)}</div></div>`;}
+/* ---------- questions view (review and copy) ---------- */
+const qText=q=>`${q.id} [${q.type}${q.weak_point?', weak point':''}]\n${q.question}\n`+['A','B','C','D'].map(l=>`${l}) ${q.options[l]}${l===q.correct?'  ✓':''}`).join('\n')+`\nExplanation: ${q.explanation}\nSource: ${q.source}\n`;
+const qHTML=q=>{const h=st.qh[q.id];return `<div class="qv"><div class="id"><span>${esc(q.id)}</span><span>${esc(TYPE_NAMES[q.type]||q.type)}</span>${q.weak_point?'<span class="wk">weak point</span>':''}${h?`<span>${h.ok}/${h.n} right</span>`:''}</div><b class="q">${esc(q.question)}</b><ol>${['A','B','C','D'].map(l=>`<li class="${l===q.correct?'ok':''}">${l}) ${esc(q.options[l])}${l===q.correct?' ✓':''}</li>`).join('')}</ol><p>${esc(q.explanation)}</p><p>${esc(q.source)}${q.intro?' · has a New fact card':''}</p></div>`;};
+function copyWindow(title,text,note){sheet(`<h3>${esc(title)}</h3><p>${esc(note||'Copy this and paste it into your chat with Claude.')}</p><textarea class="copybox" readonly>${esc(text)}</textarea><button class="btn" id="cp" type="button">Copy</button><button class="btn ghost" id="cl" type="button">Close</button>`,
+  s=>{const ta=s.querySelector('textarea');s.querySelector('#cp').onclick=async e=>{const b=e.currentTarget;const ok=await copyText(text,ta);b.textContent=ok?'Copied ✓':'Select the text and copy it';};s.querySelector('#cl').onclick=closeSheet;});}
+async function copyText(t,ta){try{await navigator.clipboard.writeText(t);return true;}catch(e){}
+  try{const el=ta||document.createElement('textarea');if(!ta){el.value=t;el.style.position='fixed';el.style.opacity='0';document.body.appendChild(el);}el.removeAttribute('readonly');el.focus();el.select();el.setSelectionRange(0,t.length);const ok=document.execCommand('copy');el.setAttribute('readonly','');if(!ta)el.remove();return ok;}catch(e){return false;}}
+function renderQuestions(v){const P=PARTS[st.part];
+  const units=P.ch.map((c,ci)=>({c,ci,qs:c.mems.flatMap(m=>QBM[m.id]||[])}));const total=units.reduce((a,u)=>a+u.qs.length,0);
+  v.querySelector('#cxnote').textContent=total?`${total} questions in ${P.title}. Tap Copy to send a unit to Claude with your edits (quote the IDs).`:`${P.title} has no question bank yet. Below are the statements its lessons use now (each is false and is corrected by the memory named).`;
+  const draw=()=>{const s=(document.getElementById('q').value||'').toLowerCase().trim();const box=document.getElementById('cx');box.innerHTML='';let n=0;
+    units.forEach(u=>{let html='',txt='';
+      if(total){const qs=u.qs.filter(q=>!s||(q.id+' '+q.question+' '+Object.values(q.options).join(' ')+' '+q.explanation).toLowerCase().includes(s));if(!qs.length)return;n+=qs.length;html=qs.map(qHTML).join('');txt=qs.map(qText).join('\n');}
+      else{const cs=u.c.qs.filter(x=>!s||(x[0]+' '+x[1]).toLowerCase().includes(s));if(!cs.length)return;n+=cs.length;html=cs.map(x=>`<div class="qv"><div class="id">${esc(x[1])}</div><b class="q">“${esc(x[0])}”</b><p>Corrected by: ${esc(MEM[x[1]]?MEM[x[1]].t:x[1])}</p></div>`).join('');txt=cs.map(x=>`${x[1]}: "${x[0]}" (false; memory: ${MEM[x[1]]?MEM[x[1]].t:''})`).join('\n');}
+      const sec=document.createElement('section');sec.className='cx-ch';sec.innerHTML=`<div class="cxh"><h3>Unit ${u.ci+1} · ${esc(u.c.name)}</h3><button class="mini" type="button">Copy</button></div>`+html;
+      sec.querySelector('.mini').onclick=()=>copyWindow(`Unit ${u.ci+1} · ${u.c.name}`,`${P.title} · Unit ${u.ci+1} · ${u.c.name}\n\n`+txt,'Copy this, then paste it to Claude with your corrections (refer to each question by its ID).');box.appendChild(sec);});
+    if(!n)box.innerHTML='<p class="note">Nothing matches that search.</p>';};
+  document.getElementById('q').oninput=draw;draw();
+  const all=document.getElementById('cxall');all.hidden=!total;all.onclick=()=>copyWindow(P.title+' · all questions',`${P.title} · all questions\n\n`+units.map(u=>`== Unit ${u.ci+1} · ${u.c.name} ==\n\n`+u.qs.map(qText).join('\n')).join('\n'));}
+function renderCodex(v){const qv=st.cxv==='q';
+  v.innerHTML=`<h1 class="sec-h">Codex</h1><div class="seg inl" role="group" aria-label="Codex view"><button type="button" data-v="mem" aria-pressed="${!qv}">Memories</button><button type="button" data-v="q" aria-pressed="${qv}">Questions</button></div>
+  <p class="note" id="cxnote">Every memory in ${esc(PARTS[st.part].title)}, ready to study.</p><input class="search" id="q" type="search" placeholder="${qv?'Search a question, answer or ID':'Search a name, treaty or year'}" aria-label="Search"><button class="btn ghost" id="cxall" type="button" hidden style="margin:6px 0 2px">Copy all questions in this part</button><div id="cx"></div><p class="credits" id="cred"></p>`;
+  v.querySelector('.seg.inl').onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;st.cxv=b.dataset.v;save();renderCodex(v);};
+  if(qv){renderQuestions(v);return;}
   const draw=()=>{const q=(document.getElementById('q').value||'').toLowerCase().trim();const box=document.getElementById('cx');box.innerHTML='';let n=0;
     PARTS[st.part].ch.forEach((c,ci)=>{const ms=c.mems.filter(m=>!q||(m.t+' '+m.y+' '+m.d).toLowerCase().includes(q));if(!ms.length)return;n+=ms.length;
       const s=document.createElement('section');s.className='cx-ch';s.innerHTML=`<h3>Unit ${ci+1} · ${esc(c.name)}<small>${esc(c.years)}</small></h3>`+ms.map(memHTML).join('');box.appendChild(s);});
@@ -461,7 +602,7 @@ function renderProfile(v){const parts=PARTS.map((p,pi)=>{const L=lessonsFor(pi);
 
 /* ---------- sheet ---------- */
 const sh=document.getElementById('sheet');
-function sheet(html,bind){sh.innerHTML='<div class="p" role="dialog" aria-modal="true">'+html+'</div>';sh.hidden=false;bind&&bind(sh);const f=sh.querySelector('button');f&&f.focus();}
+function sheet(html,bind){sh.classList.toggle('bw',!!(E&&!LE.hidden));sh.innerHTML='<div class="p" role="dialog" aria-modal="true">'+html+'</div>';sh.hidden=false;bind&&bind(sh);const f=sh.querySelector('button');f&&f.focus();}
 function closeSheet(){sh.hidden=true;sh.innerHTML='';}
 sh.addEventListener('click',e=>{if(e.target===sh)closeSheet();});
 function openGuide(pi,ci){const c=PARTS[pi].ch[ci];sheet(`<h3>${esc(c.name)}</h3><p>${esc(c.years)} · ${c.mems.length} memories</p><div class="list">${c.mems.map(memHTML).join('')}</div><button class="btn" id="ok" type="button">Close</button>`,s=>{s.querySelector('#ok').onclick=closeSheet;});}
@@ -470,7 +611,7 @@ function openGuide(pi,ci){const c=PARTS[pi].ch[ci];sheet(`<h3>${esc(c.name)}</h3
 const LE=document.getElementById('lesson');
 let R=null; // running lesson
 function startLesson(L){const items=buildItems(L);R={L,queue:items.slice(),total:items.length,done:0,checks:0,firstTry:0,mistakes:0,wrongOnce:new Set(),sel:null,phase:'ask'};
-  LE.hidden=false;document.body.style.overflow='hidden';LE.innerHTML=`<div class="in gutter"><div class="lhead"><button class="x" id="quit" type="button" aria-label="Quit lesson">${IC.x}</button><div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="100"><i></i></div><span class="again" id="again" hidden></span></div><div class="lbody" id="lb" aria-live="polite"></div></div><div class="lfoot" id="lf"><div class="in gutter" style="flex:none"></div></div>`;
+  LE.hidden=false;LE.classList.remove('bw');document.body.style.overflow='hidden';LE.innerHTML=`<div class="in gutter"><div class="lhead"><button class="x" id="quit" type="button" aria-label="Quit lesson">${IC.x}</button><div class="prog" role="progressbar" aria-valuemin="0" aria-valuemax="100"><i></i></div><span class="again" id="again" hidden></span></div><div class="lbody" id="lb" aria-live="polite"></div></div><div class="lfoot" id="lf"><div class="in gutter" style="flex:none"></div></div>`;
   document.getElementById('quit').onclick=askQuit;showItem();}
 function askQuit(){sheet(`<h3>Quit this lesson?</h3><p>Your progress in this lesson will be lost.</p><button class="btn" id="stay" type="button">Keep learning</button><button class="btn ghost" id="leave" type="button">Quit</button>`,s=>{s.querySelector('#stay').onclick=closeSheet;s.querySelector('#leave').onclick=()=>{closeSheet();endLesson(false);};});}
 function setProg(){const p=Math.round(R.done/R.total*100);const bar=LE.querySelector('.prog');bar.querySelector('i').style.width=p+'%';bar.setAttribute('aria-valuenow',p);const ag=document.getElementById('again');const back=R.queue.filter(it=>it.retry).length;ag.hidden=!back;ag.textContent=back?back+' to retry':'';}
@@ -478,7 +619,9 @@ function foot(html,cls){const f=document.getElementById('lf');f.className='lfoot
 function cur(){return R.queue[0];}
 function showItem(){setProg();R.sel=null;R.phase='ask';const it=cur();const lb=document.getElementById('lb');lb.scrollTop=0;
   if(!it){finish();return;}
-  if(it.type==='learn'){const m=it.m,ph=MEMPH[m.id];lb.innerHTML=`<div class="kicker">New memory</div><div class="learn">${img(ph,'',m.t)}<span class="y">${esc(m.y)}</span><h3>${esc(m.t)}</h3><p>${esc(m.d)}</p></div>`;
+  if(it.type==='learn'||it.type==='fact'){const m=it.m;
+    lb.innerHTML=it.type==='learn'?`<div class="kicker">New memory</div><div class="learn">${img(MEMPH[m.id],'',m.t)}<span class="y">${esc(m.y)}</span><h3>${esc(m.t)}</h3><p>${esc(expandAcr(m.d,m.part))}</p>${capOf(m)}</div>`
+      :`<div class="kicker">New fact</div><div class="fact"><small>${esc(m?m.t:'')}</small><p>${esc(expandAcr(it.text,m&&m.part))}</p></div>`;
     foot('<button class="btn" id="go" type="button">Got it</button>');document.getElementById('go').onclick=()=>{R.queue.shift();R.done++;showItem();};document.getElementById('go').focus({preventScroll:true});return;}
   if(it.type==='choice'){lb.innerHTML=`<div class="kicker">${esc(it.kicker)}</div>${it.photo?img(it.photo,'photo','Portrait to identify'):''}<h2 class="prompt">${esc(it.prompt)}</h2>${it.quote?`<div class="quote">${esc(it.quote)}</div>`:''}<div class="opts${it.tf?' tf':''}" role="group" aria-label="Answers"></div>`;
     const box=lb.querySelector('.opts');shuffleOnce(it);it.opts.forEach((o,i)=>{const b=document.createElement('button');b.type='button';b.className='opt';b.setAttribute('aria-pressed','false');b.dataset.v=o.v;b.innerHTML=(it.tf?'':`<span class="n">${i+1}</span>`)+`<span>${esc(o.label)}</span>`;b.onclick=()=>{if(R.phase!=='ask')return;R.sel=o.v;box.querySelectorAll('.opt').forEach(x=>x.setAttribute('aria-pressed',x===b?'true':'false'));checkBtn(true);};box.appendChild(b);});
@@ -508,7 +651,7 @@ function checkMap(it){if(!R.sel)return;const ok=sameSet(R.sel,it.a);record(it,ok
   const names=it.a.map(cName).join(', ');after(it,ok,ok?names:`Correct answer: <b>${esc(names)}</b><br>${esc(it.why||'')}`);}
 function shuffleOnce(it){if(!it._sh){it.opts=it.tf?it.opts:shuffle(it.opts);it._sh=true;}}
 function checkBtn(on){const b=document.getElementById('chk');if(b)b.disabled=!on;}
-function record(it,ok){R.checks++;st.stats.answers++;if(ok&&!it.retry){R.firstTry++;st.stats.correct++;}}
+function record(it,ok){R.checks++;st.stats.answers++;if(ok&&!it.retry){R.firstTry++;st.stats.correct++;}if(it.bank&&!it.retry)recQ(it.bank.id,ok);}
 function after(it,ok,detail){R.phase='fb';
   if(ok){sGood();foot(`<div class="fb">${IC.good}<div><h4>${it.retry?'Got it this time!':pickPraise()}</h4>${detail?`<p>${esc(detail)}</p>`:''}</div></div><button class="btn good" id="go" type="button">Continue</button>`,'good');}
   else{sBad();R.mistakes++;foot(`<div class="fb">${IC.bad}<div><h4>Not quite</h4><p>${detail}</p><p style="color:var(--muted);margin-top:6px">This one will come back at the end of the lesson.</p></div></div><button class="btn badc" id="go" type="button">Continue</button>`,'bad');}
@@ -518,7 +661,9 @@ const PRAISE=['Correct!','Nicely done!','Exactly!','Spot on!','Great memory!'];
 const pickPraise=()=>PRAISE[rnd(PRAISE.length)];
 function checkChoice(it){if(R.sel==null)return;const ok=String(R.sel)===String(it.ans);record(it,ok);
   LE.querySelectorAll('.opt').forEach(b=>{if(String(b.dataset.v)===String(it.ans))b.classList.add('ok');else if(String(b.dataset.v)===String(R.sel))b.classList.add('no');});
-  const m=it.m;const why=`<b>${esc(m.t)}</b> (${esc(m.y)}): ${esc(m.d)}`;
+  const m=it.m;
+  if(it.bank){const x=expandAcr(it.bank.explanation,m&&m.part);after(it,ok,ok?x:`Correct answer: <b>${esc(it.right)}</b><br>${esc(x)}`);return;}
+  const why=`<b>${esc(m.t)}</b> (${esc(m.y)}): ${esc(expandAcr(m.d,m.part))}`;
   after(it,ok,ok?(it.kicker==='Who is this?'?m.t:m.t+' — '+m.y):(it.right===m.t?`Correct answer: ${why}`:`Correct answer: <b>${esc(it.right)}</b><br>${why}`));}
 function pairsDone(it,errs){const ok=errs===0;record(it,ok);after(it,ok,ok?'All pairs matched.':`You made ${errs} wrong match${errs>1?'es':''}. Correct pairs:<br>`+it.items.map(x=>`<b>${esc(x.t)}</b> — ${esc(x.y)}`).join('<br>'));}
 function checkOrder(it){const ok=R.sel&&R.sel.join()===it.ans.join();record(it,ok);
@@ -535,101 +680,179 @@ function finish(){const L=R.L;const first=!st.done[L.id];const base=L.kind==='te
   foot('<button class="btn" id="go" type="button">Continue</button>');document.getElementById('go').onclick=()=>endLesson(true);document.getElementById('go').focus({preventScroll:true});}
 function endLesson(){LE.hidden=true;LE.innerHTML='';document.body.style.overflow='';R=null;renderTop();renderPath.scrolled=false;tab='learn';renderTabs();render();}
 
-/* ---------- mock exam ---------- */
-const EX_N=30,EX_MS=40*60*1000;
+/* ---------- exam engine: black and white, nothing revealed until you submit ---------- */
 let E=null; // running exam
-const partLabel=pi=>PARTS[pi].short||(PARTS[pi].title.split('·')[1]||PARTS[pi].title).trim();
+const MODE_NAMES={quick:'Quick quiz',chapter:'Chapter test',weak:'Weak points',full:'Full mock',review:'Review mistakes',practice:'Practice'};
+const LET=['A','B','C','D'];
+const pct=(a,b)=>b?Math.round(a/b*100):0;
 const mmss=ms=>{const s=Math.max(0,Math.ceil(ms/1000));return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');};
-function examQ(m){const g=[exClaim,exClaim,exClaim,exDescribe,exDescribe,exDescribe,exDate,exDate,exPhoto];
-  for(const f of [...new Set(shuffle(g))]){const it=f(m);if(it&&!it.tf)return it;}return exDescribe(m);}
-function buildExam(parts){const mapPool=shuffle(MAPS.filter(q=>parts.includes(MEM[q.m].part)));const nMap=Math.min(mapPool.length,2+rnd(2));
-  const items=mapPool.slice(0,nMap).map(exMap);
-  for(const m of shuffle(parts.flatMap(pi=>partMems(pi)))){if(items.length>=EX_N)break;items.push(examQ(m));}
-  return shuffle(items);}
-const serItem=it=>Object.assign({},it,{m:it.m.id});
-const deserItem=it=>Object.assign({},it,{m:MEM[it.m]});
-function saveExam(){if(!E)return;st.examRun={items:E.items.map(serItem),ans:E.ans,flag:E.flag,idx:E.idx,end:E.end,start:E.start,parts:E.parts};save();}
-function loadExam(){const r=st.examRun;if(!r||!r.items||r.items.some(it=>!MEM[it.m]))return null;return {items:r.items.map(deserItem),ans:r.ans,flag:r.flag,idx:r.idx||0,end:r.end,start:r.start,parts:r.parts};}
-const isAnswered=a=>a!=null&&(!Array.isArray(a)||a.length>0);
-const isRight=(it,a)=>isAnswered(a)&&(it.type==='map'?sameSet(a,it.a):String(a)===String(it.ans));
-const ansText=(it,a)=>!isAnswered(a)?'No answer':it.type==='map'?a.map(cName).sort().join(', '):(it.opts.find(o=>String(o.v)===String(a))||{label:a}).label;
-const rightText=it=>it.type==='map'?it.a.map(cName).sort().join(', '):(it.opts.find(o=>String(o.v)===String(it.ans))||{label:it.right}).label;
-
-function renderExamTab(v){
-  if(st.examRun&&st.examRun.end<=Date.now()){E=loadExam();if(E){openExamShell();finishExam(true);}else{delete st.examRun;save();}}
-  const run=st.examRun;const sel=Array.isArray(st.examParts)?st.examParts.filter(pi=>PARTS[pi]):PARTS.map((_,i)=>i);
-  const hist=(st.exams||[]).slice(0,12);
-  v.innerHTML=`<h1 class="sec-h">Mock exam</h1><p class="note">${EX_N} questions drawn at random, ${EX_MS/60000} minutes on the clock. Move freely between questions, change your answers and mark any to come back to. Your score and the corrections come at the end.</p>
-  ${run?`<div class="card"><b>Exam in progress</b><p class="note">${mmss(run.end-Date.now())} left · ${run.ans.filter(isAnswered).length} of ${run.items.length} answered. The clock keeps running while you are away.</p><button class="btn" id="xres" type="button">Resume exam</button></div>`:''}
-  <div class="card"><b>Parts to include</b><div class="chips" id="xparts">${PARTS.map((p,i)=>`<button type="button" data-p="${i}" aria-pressed="${sel.includes(i)}" title="${esc(p.title)}">${esc(partLabel(i))}</button>`).join('')}</div>
-  <p class="note" id="xinfo" style="margin:10px 0 12px"></p><button class="btn${run?' ghost':''}" id="xgo" type="button">${run?'Start a new exam':'Start exam'}</button></div>
-  <div class="card"><b>Past attempts</b>${hist.length?hist.map(h=>`<div class="row"><b style="font-weight:400">${esc(h.d)} · ${esc(h.parts)}</b><span>${h.score} / ${h.n} · ${Math.round(h.score/h.n*100)}%</span></div>`).join(''):'<p class="note">No attempts yet.</p>'}</div>`;
-  const info=()=>{const cur=Array.isArray(st.examParts)?st.examParts:PARTS.map((_,i)=>i);const n=cur.reduce((a,pi)=>a+partMems(pi).length,0);const nm=MAPS.filter(q=>cur.includes(MEM[q.m].part)).length;
-    document.getElementById('xinfo').textContent=cur.length?`${n} memories${nm?' and '+nm+' map questions':''} in the draw.`:'Choose at least one part.';document.getElementById('xgo').disabled=!cur.length;};
-  document.getElementById('xparts').onclick=e=>{const b=e.target.closest('[data-p]');if(!b)return;const pi=+b.dataset.p;let cur=Array.isArray(st.examParts)?st.examParts.slice():PARTS.map((_,i)=>i);
-    cur=cur.includes(pi)?cur.filter(x=>x!==pi):cur.concat(pi).sort((a,b)=>a-b);st.examParts=cur;save();b.setAttribute('aria-pressed',String(cur.includes(pi)));info();};
-  info();
-  const go=()=>{const parts=Array.isArray(st.examParts)?st.examParts:PARTS.map((_,i)=>i);if(!parts.length)return;startExam(parts);};
-  document.getElementById('xgo').onclick=()=>run?sheet(`<h3>Start a new exam?</h3><p>The exam in progress will be discarded.</p><button class="btn" id="yes" type="button">Start new exam</button><button class="btn ghost" id="no" type="button">Cancel</button>`,s=>{s.querySelector('#yes').onclick=()=>{closeSheet();delete st.examRun;save();go();};s.querySelector('#no').onclick=closeSheet;}):go();
-  const rb=document.getElementById('xres');if(rb)rb.onclick=()=>{E=loadExam();if(!E){delete st.examRun;save();render();return;}openExamShell();showQ();};}
-
-function startExam(parts){const now=Date.now();const items=buildExam(parts);E={items,ans:items.map(()=>null),flag:items.map(()=>false),idx:0,start:now,end:now+EX_MS,parts};saveExam();openExamShell();showQ();}
-function openExamShell(){LE.hidden=false;document.body.style.overflow='hidden';
-  LE.innerHTML=`<div class="in gutter"><div class="lhead"><button class="x" id="xq" type="button" aria-label="Leave exam">${IC.x}</button><div class="prog" role="progressbar" aria-label="Questions answered" aria-valuemin="0" aria-valuemax="100"><i></i></div><span class="xtimer" id="xt" role="timer" aria-label="Time left"></span></div><div class="lbody" id="lb"></div></div><div class="lfoot" id="lf"><div class="in gutter" style="flex:none"></div></div>`;
-  document.getElementById('xq').onclick=askLeaveExam;clearInterval(openExamShell.t);openExamShell.t=setInterval(tickExam,500);tickExam();}
-function tickExam(){if(!E||E.done)return;const left=E.end-Date.now();const t=document.getElementById('xt');if(!t)return;
-  if(left<=0){finishExam(true);return;}t.textContent=mmss(left);t.classList.toggle('low',left<5*60000);}
-function examProg(){const n=E.ans.filter(isAnswered).length;const p=Math.round(n/E.items.length*100);const bar=LE.querySelector('.prog');if(bar){bar.querySelector('i').style.width=p+'%';bar.setAttribute('aria-valuenow',p);}}
-function showQ(){const i=E.idx,it=E.items[i],lb=document.getElementById('lb');lb.scrollTop=0;examProg();
-  lb.innerHTML=`<div class="xtop"><span class="kicker" style="margin:0">Question ${i+1} of ${E.items.length} · ${esc(it.kicker)}</span><button class="flag" id="xf" type="button" aria-pressed="${!!E.flag[i]}">⚑ Mark</button></div>
-    ${it.photo?img(it.photo,'photo','Portrait to identify'):''}<h2 class="prompt">${esc(it.prompt)}</h2>${it.quote?`<div class="quote">${esc(it.quote)}</div>`:''}<div id="xa"></div>`;
-  document.getElementById('xf').onclick=e=>{E.flag[i]=!E.flag[i];e.currentTarget.setAttribute('aria-pressed',String(E.flag[i]));saveExam();};
+/* correct letters spread evenly over the exam, never the same letter twice in a row */
+function letterPlan(n){let s=[];while(s.length<n){let b;do{b=shuffle(LET);}while(s.length&&b[0]===s[s.length-1]);s=s.concat(b);}return s.slice(0,n);}
+function arrange(q,target){const others=shuffle(LET.filter(l=>l!==q.correct));return LET.map(pos=>pos===target?q.correct:others.shift());}
+const reviewIds=test=>Object.keys(st.qh).filter(id=>QB[id]&&QB[id].test===test&&inReview(id));
+function buildSet(test,mode,opt){const chs=TESTS[test].ch,M=MODES[test];let out=[];
+  if(mode==='quick'||mode==='chapter'){const c=chs.find(c=>c.n===opt.ch)||chs[0];if(c)out=pickN(c.qs,M[mode][0]);}
+  else if(mode==='review')out=reviewIds(test).map(id=>QB[id]);
+  else if(mode==='practice')out=(opt.ids||[]).map(id=>QB[id]).filter(Boolean);
+  else if(mode==='weak'){const n=M.weak[0],pool=chs.flatMap(c=>c.qs);out=shuffle(pool.filter(q=>inReview(q.id))).slice(0,Math.ceil(n*.6));
+    out=out.concat(pickN(pool.filter(q=>q.weak_point&&!out.includes(q)),n-out.length));
+    if(out.length<n)out=out.concat(pickN(pool.filter(q=>!out.includes(q)),n-out.length));}
+  else if(mode==='full'){const n=M.full[0];const per=chs.map(()=>Math.floor(n/chs.length));shuffle(chs.map((_,i)=>i)).slice(0,n-per.reduce((a,b)=>a+b,0)).forEach(i=>per[i]++);
+    chs.forEach((c,i)=>{const k=Math.min(per[i],c.qs.length);const a=pickN(c.qs.filter(q=>q.weak_point),Math.round(k*.4));let b=pickN(c.qs.filter(q=>!q.weak_point),k-a.length);
+      if(a.length+b.length<k)b=b.concat(pickN(c.qs.filter(q=>!a.includes(q)&&!b.includes(q)),k-a.length-b.length));out=out.concat(a,b);});
+    if(out.length<n)out=out.concat(pickN(chs.flatMap(c=>c.qs).filter(q=>!out.includes(q)),n-out.length));}
+  return shuffle(out);}
+function startX(test,mode,opt){opt=opt||{};const qs=buildSet(test,mode,opt);
+  if(!qs.length){sheet(`<h3>No questions available</h3><p>${mode==='review'?'You have no mistakes to review right now.':'There are no questions for this choice yet.'}</p><button class="btn" id="ok" type="button">OK</button>`,s=>{s.querySelector('#ok').onclick=closeSheet;});return;}
+  const M=MODES[test][mode];const timed=mode==='quick'?!!st.xqt:!!M;const plan=letterPlan(qs.length);const now=Date.now();
+  const T=TESTS[test];const title=opt.title||(MODE_NAMES[mode]+((mode==='quick'||mode==='chapter')&&opt.ch?' · '+T.chName+' '+opt.ch:''));
+  E={test,mode,title,ids:qs.map(q=>q.id),ord:qs.map((q,i)=>arrange(q,plan[i])),ans:qs.map(()=>null),strike:qs.map(()=>[]),flag:qs.map(()=>false),idx:0,start:now,end:timed?now+M[1]*60000:0,mins:timed?M[1]:0};
+  closeSheet();saveX();openX();showX();}
+function saveX(){if(!E||E.done)return;st.xrun={test:E.test,mode:E.mode,title:E.title,ids:E.ids,ord:E.ord,ans:E.ans,strike:E.strike,flag:E.flag,idx:E.idx,start:E.start,end:E.end,mins:E.mins};save();}
+function loadX(){const r=st.xrun;if(!r||!r.ids||r.ids.some(id=>!QB[id]))return null;return Object.assign({},r);}
+function openX(){LE.hidden=false;LE.classList.add('bw');document.body.style.overflow='hidden';
+  LE.innerHTML=`<div class="in gutter"><div class="xhead"><button class="x" id="xq" type="button" aria-label="Leave the exam">${IC.x}</button><span class="xtitle">${esc(TESTS[E.test].name)} · ${esc(E.title)}</span><span class="xtimer" id="xt" role="timer" aria-label="Time left"${E.end?'':' hidden'}></span><button class="mini" id="xsub" type="button" style="background:#000;color:#fff;border-color:#666">Submit</button></div><nav class="xbar" id="xbar" aria-label="Questions"></nav><div class="lbody" id="lb"></div></div><div class="lfoot" id="lf"><div class="in gutter" style="flex:none"></div></div>`;
+  document.getElementById('xq').onclick=()=>E.done?closeX():askLeaveX();document.getElementById('xsub').onclick=askSubmit;
+  document.getElementById('xbar').onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=+b.dataset.k;
+    if(E.done){const el=document.getElementById('rv'+k);if(el){const d=el.closest('details');if(d)d.open=true;el.scrollIntoView({behavior:'smooth',block:'start'});}return;}
+    E.idx=k;saveX();showX();};
+  clearInterval(openX.t);if(E.end){openX.t=setInterval(tickX,500);tickX();}}
+function tickX(){if(!E||E.done)return;const left=E.end-Date.now();if(left<=0){finishX(true);return;}const t=document.getElementById('xt');if(t){t.textContent=mmss(left);t.classList.toggle('low',left<5*60000);}}
+function drawBar(res){const bar=document.getElementById('xbar');if(!bar)return;
+  bar.innerHTML=E.ids.map((_,k)=>{const cls=res?(res[k]?'ok':'ko'):((E.ans[k]?'ans':'')+(E.flag[k]?' fl':'')+(k===E.idx?' now':''));
+    const lab=res?(res[k]?', correct':', wrong'):(E.ans[k]?', answered':', not answered')+(E.flag[k]?', marked':'');return `<button type="button" data-k="${k}" class="${cls}" aria-label="Question ${k+1}${lab}">${k+1}</button>`;}).join('');
+  if(!res){const cur=bar.children[E.idx];if(cur)bar.scrollLeft=Math.max(0,cur.offsetLeft-bar.clientWidth/2+cur.offsetWidth/2);}}
+function showX(){const i=E.idx,q=QB[E.ids[i]],n=E.ids.length,lb=document.getElementById('lb');lb.scrollTop=0;drawBar();
+  lb.innerHTML=`<div class="xtop"><span class="kicker" style="margin:0">Question ${i+1} of ${n}</span><button class="flag" id="xf" type="button" aria-pressed="${!!E.flag[i]}">⚑ Mark</button></div><h2 class="prompt">${esc(q.question)}</h2><div class="opts" id="xa" role="group" aria-label="Answers"></div><p class="note" style="margin-top:12px">Tap ✕ to strike out an option you have ruled out; tap it again to bring it back.</p>`;
+  document.getElementById('xf').onclick=e=>{E.flag[i]=!E.flag[i];e.currentTarget.setAttribute('aria-pressed',String(E.flag[i]));saveX();drawBar();};
   const box=document.getElementById('xa');
-  if(it.type==='map'){mapWidget(box,new Set(E.ans[i]||[]),s=>{E.ans[i]=s.size?[...s]:null;saveExam();examProg();});}
-  else{box.className='opts';it.opts.forEach((o,k)=>{const b=document.createElement('button');b.type='button';b.className='opt';b.dataset.v=o.v;b.setAttribute('aria-pressed',String(String(E.ans[i])===String(o.v)));b.innerHTML=`<span class="n">${k+1}</span><span>${esc(o.label)}</span>`;
-    b.onclick=()=>{E.ans[i]=o.v;box.querySelectorAll('.opt').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));saveExam();examProg();};box.appendChild(b);});}
-  const last=i===E.items.length-1;
-  foot(`<div class="xnav"><button class="btn ghost" id="xp" type="button"${i===0?' disabled':''}>‹ Back</button><button class="btn ghost grid" id="xg" type="button" aria-label="All questions">${i+1}/${E.items.length}</button><button class="btn${last?' good':''}" id="xn" type="button">${last?'Finish':'Next ›'}</button></div>`);
-  document.getElementById('xp').onclick=()=>{if(E.idx>0){E.idx--;saveExam();showQ();}};
-  document.getElementById('xn').onclick=()=>{if(last)askFinish();else{E.idx++;saveExam();showQ();}};
-  document.getElementById('xg').onclick=openGrid;}
-function openGrid(){const n=E.ans.filter(isAnswered).length,f=E.flag.filter(Boolean).length;
-  sheet(`<h3>All questions</h3><p>${n} of ${E.items.length} answered${f?' · '+f+' marked':''}</p><div class="qgrid">${E.items.map((_,k)=>`<button type="button" data-k="${k}" class="${isAnswered(E.ans[k])?'ans':''}${E.flag[k]?' fl':''}${k===E.idx?' now':''}" aria-label="Question ${k+1}${isAnswered(E.ans[k])?', answered':''}${E.flag[k]?', marked':''}">${k+1}</button>`).join('')}</div><button class="btn good" id="fin" type="button">Finish exam</button><button class="btn ghost" id="cl" type="button">Back to the question</button>`,
-    s=>{s.querySelector('.qgrid').onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;E.idx=+b.dataset.k;saveExam();closeSheet();showQ();};s.querySelector('#fin').onclick=()=>{closeSheet();askFinish();};s.querySelector('#cl').onclick=closeSheet;});}
-function askFinish(){const open=E.ans.filter(a=>!isAnswered(a)).length,f=E.flag.filter(Boolean).length;
-  sheet(`<h3>Finish the exam?</h3><p>${open?open+' question'+(open>1?'s':'')+' unanswered. ':'Every question answered. '}${f?f+' marked for review. ':''}${mmss(E.end-Date.now())} left.</p><button class="btn good" id="yes" type="button">Finish and see results</button><button class="btn ghost" id="no" type="button">Keep working</button>`,
-    s=>{s.querySelector('#yes').onclick=()=>{closeSheet();finishExam(false);};s.querySelector('#no').onclick=closeSheet;});}
-function askLeaveExam(){sheet(`<h3>Leave the exam?</h3><p>Your answers are saved and the clock keeps running. Resume any time from the Exam tab.</p><button class="btn" id="stay" type="button">Keep going</button><button class="btn ghost" id="leave" type="button">Leave for now</button><button class="btn danger" id="drop" type="button">Abandon exam</button>`,
-  s=>{s.querySelector('#stay').onclick=closeSheet;s.querySelector('#leave').onclick=()=>{closeSheet();saveExam();closeExam();};s.querySelector('#drop').onclick=()=>{closeSheet();delete st.examRun;save();closeExam();};});}
-function closeExam(){clearInterval(openExamShell.t);E=null;LE.hidden=true;LE.innerHTML='';document.body.style.overflow='';tab='exam';renderTop();renderTabs();render();}
-function finishExam(timeUp){if(!E||E.done)return;E.done=true;clearInterval(openExamShell.t);closeSheet();
-  const res=E.items.map((it,k)=>isRight(it,E.ans[k]));const score=res.filter(Boolean).length,n=E.items.length;
-  const used=Math.min(EX_MS,Math.max(0,(timeUp?E.end:Date.now())-E.start));
-  st.exams=[{d:today(),score,n,parts:E.parts.map(partLabel).join(', '),secs:Math.round(used/1000)}].concat(st.exams||[]).slice(0,30);
+  const paint=()=>{box.innerHTML='';E.ord[i].forEach((orig,k)=>{const pos=LET[k],struck=E.strike[i].includes(orig),row=document.createElement('div');row.className='xrow';
+    row.innerHTML=`<button type="button" class="opt${struck?' struck':''}" aria-pressed="${E.ans[i]===orig}"><span class="n">${pos}</span><span>${esc(q.options[orig])}</span></button><button type="button" class="xs" aria-pressed="${struck}" aria-label="${struck?'Bring back':'Strike out'} option ${pos}">✕</button>`;
+    row.firstChild.onclick=()=>{E.ans[i]=E.ans[i]===orig?null:orig;E.strike[i]=E.strike[i].filter(x=>x!==orig);saveX();paint();drawBar();};
+    row.lastChild.onclick=()=>{if(struck)E.strike[i]=E.strike[i].filter(x=>x!==orig);else{E.strike[i].push(orig);if(E.ans[i]===orig)E.ans[i]=null;}saveX();paint();drawBar();};
+    box.appendChild(row);});};
+  paint();const last=i===n-1;
+  foot(`<div class="xnav"><button class="btn ghost" id="xp" type="button"${i===0?' disabled':''}>‹ Back</button><button class="btn${last?' good':''}" id="xn" type="button">${last?'Submit':'Next ›'}</button></div>`);
+  document.getElementById('xp').onclick=()=>{if(E.idx>0){E.idx--;saveX();showX();}};
+  document.getElementById('xn').onclick=()=>{if(last)askSubmit();else{E.idx++;saveX();showX();}};}
+function askSubmit(){if(!E||E.done)return;const open=E.ans.filter(a=>!a).length,f=E.flag.filter(Boolean).length;
+  sheet(`<h3>Submit the exam?</h3><p>${open?open+' question'+(open>1?'s':'')+' unanswered. ':'Every question answered. '}${f?f+' marked. ':''}${E.end?mmss(E.end-Date.now())+' left.':''}</p><button class="btn good" id="yes" type="button">Submit and see results</button><button class="btn ghost" id="no" type="button">Keep working</button>`,
+    s=>{s.querySelector('#yes').onclick=()=>{closeSheet();finishX(false);};s.querySelector('#no').onclick=closeSheet;});}
+function askLeaveX(){sheet(`<h3>Leave the exam?</h3><p>Your answers are saved${E.end?' and the clock keeps running':''}. Resume from the Exam tab.</p><button class="btn" id="stay" type="button">Keep going</button><button class="btn ghost" id="leave" type="button">Leave for now</button><button class="btn danger" id="drop" type="button">Abandon exam</button>`,
+  s=>{s.querySelector('#stay').onclick=closeSheet;s.querySelector('#leave').onclick=()=>{closeSheet();saveX();closeX();};s.querySelector('#drop').onclick=()=>{closeSheet();delete st.xrun;save();closeX();};});}
+function closeX(){clearInterval(openX.t);E=null;LE.hidden=true;LE.classList.remove('bw');LE.innerHTML='';document.body.style.overflow='';closeSheet();tab='exam';renderTop();renderTabs();render();}
+function finishX(timeUp){if(!E||E.done)return;E.done=true;clearInterval(openX.t);closeSheet();
+  const qs=E.ids.map(id=>QB[id]);const res=qs.map((q,k)=>E.ans[k]===q.correct);const score=res.filter(Boolean).length,n=qs.length;
+  const used=Math.max(0,Math.min(E.end?E.end-E.start:Infinity,(timeUp&&E.end?E.end:Date.now())-E.start));
+  qs.forEach((q,k)=>recQ(q.id,res[k]));
+  const by=f=>{const o={};qs.forEach((q,k)=>{const key=f(q);o[key]=o[key]||[0,0];o[key][1]++;if(res[k])o[key][0]++;});return o;};
+  Object.assign(E,{res,score,used,timeUp,byCh:by(q=>q.chapter),byType:by(q=>q.type)});
+  st.xhist=[{d:today(),ts:Date.now(),test:E.test,mode:E.mode,title:E.title,score,n,secs:Math.round(used/1000),byCh:E.byCh,byType:E.byType,wrong:E.ids.filter((_,k)=>!res[k])}].concat(st.xhist||[]).slice(0,60);
   st.xp+=score;const t=today();if(st.streak.last!==t){st.streak.count=(st.streak.last===yesterday()?st.streak.count:0)+1;st.streak.last=t;}
-  delete st.examRun;save();sWin();
-  const byPart={};E.items.forEach((it,k)=>{const p=it.m.part;byPart[p]=byPart[p]||[0,0];byPart[p][1]++;if(res[k])byPart[p][0]++;});
-  const t2=document.getElementById('xt');if(t2)t2.hidden=true;
-  const bar=LE.querySelector('.prog i');if(bar)bar.style.width=Math.round(score/n*100)+'%';
+  delete st.xrun;save();sWin();
+  ['xt','xsub'].forEach(id=>{const el=document.getElementById(id);if(el)el.hidden=true;});
+  showResults();}
+const optLine=(k,orig)=>{if(!orig)return 'No answer';const q=QB[E.ids[k]];return LET[E.ord[k].indexOf(orig)]+') '+q.options[orig];};
+const chNameX=k=>{const T=TESTS[E.test],c=T.ch.find(c=>String(c.n)===String(k));return T.chName+' '+k+(c?' · '+c.title:'');};
+const statRows=(o,lab)=>Object.keys(o).sort((a,b)=>o[a][0]/o[a][1]-o[b][0]/o[b][1]).map(k=>`<div class="row"><b style="font-weight:400">${esc(lab(k))}</b><span>${o[k][0]} / ${o[k][1]}</span></div><div class="bar"><i style="width:${pct(o[k][0],o[k][1])}%"></i></div>`).join('');
+function showResults(){const qs=E.ids.map(id=>QB[id]),res=E.res,n=qs.length,score=E.score,pass=score*2>=n;drawBar(res);
   const lb=document.getElementById('lb');lb.scrollTop=0;
-  lb.innerHTML=`<div style="text-align:center;padding:14px 0 6px"><div class="kicker">${timeUp?'Time is up':'Mock exam complete'}</div><div class="score">${score}<span style="font-size:26px;color:var(--muted)"> / ${n}</span></div>
-    <p class="note" style="margin:8px 0 0">${Math.round(score/n*100)}% correct · ${mmss(used)} used of ${EX_MS/60000}:00 · +${score} XP</p></div>
-    <div class="card"><b>By part</b>${Object.keys(byPart).sort((a,b)=>a-b).map(p=>`<div class="row"><b style="font-weight:400">${esc(PARTS[p].title)}</b><span>${byPart[p][0]} / ${byPart[p][1]}</span></div><div class="bar"><i style="width:${byPart[p][0]/byPart[p][1]*100}%;background:var(--good)"></i></div>`).join('')}</div>
-    <div class="card"><b>Jump to a question</b><div class="qgrid" style="margin-top:10px">${res.map((ok,k)=>`<button type="button" data-k="${k}" class="${ok?'ok':'ko'}" aria-label="Question ${k+1}, ${ok?'correct':'wrong'}">${k+1}</button>`).join('')}</div></div>
-    <h2 class="sec-h" style="font-size:20px">Corrections</h2>
-    ${E.items.map((it,k)=>{const ok=res[k],m=it.m;return `<div class="rev ${ok?'ok':'ko'}" id="rv${k}"><div class="h ${ok?'ok':'ko'}">${ok?IC.good:IC.bad}<span>${k+1}. ${esc(it.kicker)}</span></div>
-      <p><b>${esc(it.prompt)}</b></p>${it.quote?`<p>${esc(it.quote)}</p>`:''}
-      ${ok?`<p>✓ ${esc(rightText(it))}</p>`:`<p class="mine">Your answer: ${esc(ansText(it,E.ans[k]))}</p><p>Correct: <b>${esc(rightText(it))}</b></p>`}
-      ${it.type==='map'?`<p class="note">${esc(it.why||'')}</p>`:it.quote===m.d?`<p class="note">${esc(m.y)}</p>`:`<p class="note"><b>${esc(m.t)}</b> (${esc(m.y)}): ${esc(m.d)}</p>`}</div>`;}).join('')}`;
-  lb.querySelector('.qgrid').onclick=e=>{const b=e.target.closest('[data-k]');if(b){const el=document.getElementById('rv'+b.dataset.k);el&&el.scrollIntoView({behavior:'smooth',block:'start'});}};
-  foot('<button class="btn" id="xdone" type="button">Done</button>');document.getElementById('xdone').onclick=closeExam;
-  document.getElementById('xq').onclick=closeExam;}
+  const wrong=qs.map((q,k)=>k).filter(k=>!res[k]),right=qs.map((q,k)=>k).filter(k=>res[k]);
+  const card=k=>{const q=qs[k];return `<div class="rev" id="rv${k}"><div class="h"><span>${res[k]?'✓':'✗'}</span><span>Question ${k+1} · ${esc(q.id)}</span></div><p><b>${esc(q.question)}</b></p>${res[k]?`<p>✓ ${esc(optLine(k,q.correct))}</p>`:`<p class="mine">Your answer: ${esc(optLine(k,E.ans[k]))}</p><p>Correct: <b>${esc(optLine(k,q.correct))}</b></p>`}<p class="note">${esc(q.explanation)}</p><p class="note">${esc(q.source)}</p></div>`;};
+  lb.innerHTML=`<div style="text-align:center;padding:10px 0 4px"><div class="kicker">${E.timeUp?'Time is up · submitted automatically':'Submitted'}</div><div class="score">${score}<span style="font-size:26px;color:var(--muted)"> / ${n}</span></div><div class="verdict ${pass?'pass':'fail'}">${pass?'PASS':'FAIL'}</div>
+    <p class="note" style="margin:10px 0 0">${pct(score,n)}% · pass mark 50% (${Math.ceil(n/2)}/${n}) · time used ${mmss(E.used)}${E.mins?' of '+E.mins+':00':''}</p></div>
+    <div class="xbtns"><button class="btn" id="xrev" type="button">Generate review</button><button class="btn ghost" id="xcl" type="button">Copy for Claude</button>${wrong.length?`<button class="btn ghost" id="xpr" type="button">Practise the ${wrong.length} I got wrong</button>`:''}</div>
+    <div class="card"><b>By ${TESTS[E.test].chName.toLowerCase()}</b>${statRows(E.byCh,chNameX)}</div>
+    <div class="card"><b>By question type</b>${statRows(E.byType,k=>TYPE_NAMES[k]||k)}</div>
+    <h2 class="sec-h" style="font-size:20px">${wrong.length?'Questions you got wrong ('+wrong.length+')':'No wrong answers'}</h2>${wrong.map(card).join('')}
+    ${right.length?`<details class="card"><summary><b>Questions you got right (${right.length})</b></summary><div style="margin-top:10px">${right.map(card).join('')}</div></details>`:''}`;
+  document.getElementById('xrev').onclick=showAnalysis;
+  document.getElementById('xcl').onclick=()=>copyWindow('Copy for Claude',claudePrompt());
+  const pr=document.getElementById('xpr');if(pr)pr.onclick=()=>startX(E.test,'practice',{ids:wrong.map(k=>E.ids[k]),title:'Practice · wrong answers'});
+  foot('<button class="btn" id="xdone" type="button">Done</button>');document.getElementById('xdone').onclick=closeX;}
+/* ---------- generate review: where the mistakes are and what to study next ---------- */
+function analyse(){const T=TESTS[E.test],qs=E.ids.map(id=>QB[id]),res=E.res,n=qs.length,score=E.score;
+  const wrongK=qs.map((_,k)=>k).filter(k=>!res[k]);
+  const past=(st.xhist||[]).filter(h=>h.test===E.test).slice(1,6);const avg=past.length?Math.round(past.reduce((a,h)=>a+h.score/h.n,0)/past.length*100):null;
+  const life={};Object.keys(st.qh).forEach(id=>{const q=QB[id];if(!q||q.test!==E.test)return;const h=st.qh[id],o=life[q.type]=life[q.type]||[0,0];o[0]+=h.ok;o[1]+=h.n;});
+  const sortRate=o=>Object.keys(o).sort((a,b)=>o[a][0]/o[a][1]-o[b][0]/o[b][1]);
+  const chBad=sortRate(E.byCh).filter(k=>E.byCh[k][0]<E.byCh[k][1]);
+  const typeBad=sortRate(E.byType).filter(k=>E.byType[k][0]/E.byType[k][1]<.6);
+  const lifeBad=sortRate(life).filter(k=>life[k][1]>=5&&life[k][0]/life[k][1]<.65);
+  const units={};wrongK.forEach(k=>{const m=MEM[qs[k].mem];if(!m)return;const key=m.part+'-'+m.ch;(units[key]=units[key]||{pi:m.part,ci:m.ch,ids:[]}).ids.push(qs[k].id);});
+  const ul=Object.values(units).sort((a,b)=>b.ids.length-a.ids.length);
+  const repeat=wrongK.filter(k=>{const h=st.qh[qs[k].id];return h&&h.n-h.ok>=2;});
+  const weakMiss=wrongK.filter(k=>qs[k].weak_point).length,weakAll=qs.filter(q=>q.weak_point).length;
+  const rv=reviewIds(E.test).length;
+  const unitName=u=>`${PARTS[u.pi].title} · Unit ${u.ci+1} · ${PARTS[u.pi].ch[u.ci].name}`;
+  const L=[],H=[];const add=(h,t)=>{H.push(h);L.push(t);};
+  add(`<p>${score}/${n} (${pct(score,n)}%) · ${score*2>=n?'PASS':'FAIL'} · time used ${mmss(E.used)}${E.mins?' of '+E.mins+':00':''}.${avg!=null?` Your last ${past.length} attempt${past.length>1?'s':''} averaged ${avg}%: ${pct(score,n)>=avg?'+':''}${pct(score,n)-avg} points.`:''}</p>`,
+    `${T.name} · ${E.title} · ${today()}\nScore ${score}/${n} (${pct(score,n)}%) · ${score*2>=n?'PASS':'FAIL'} · time ${mmss(E.used)}${E.mins?' of '+E.mins+':00':''}`+(avg!=null?`\nLast ${past.length} attempts averaged ${avg}% (${pct(score,n)>=avg?'+':''}${pct(score,n)-avg} points).`:''));
+  if(!wrongK.length){add('<p>No mistakes in this attempt. Try a Full mock or a Chapter test on a chapter you have not tested yet.</p>','No mistakes.');return {H,L,ul};}
+  add('<h3>Where the mistakes are</h3><ul>'+chBad.map(k=>`<li>${esc(chNameX(k))}: ${E.byCh[k][1]-E.byCh[k][0]} wrong of ${E.byCh[k][1]}</li>`).join('')+'</ul>',
+    '\nWhere the mistakes are:\n'+chBad.map(k=>`- ${chNameX(k)}: ${E.byCh[k][1]-E.byCh[k][0]} wrong of ${E.byCh[k][1]}`).join('\n'));
+  if(typeBad.length)add('<h3>Question types to work on</h3><ul>'+typeBad.map(k=>`<li>${esc(TYPE_NAMES[k]||k)}: ${E.byType[k][0]}/${E.byType[k][1]} right in this attempt${life[k]?` · ${pct(life[k][0],life[k][1])}% over all ${life[k][1]} answers`:''}</li>`).join('')+'</ul>',
+    '\nQuestion types to work on:\n'+typeBad.map(k=>`- ${TYPE_NAMES[k]||k}: ${E.byType[k][0]}/${E.byType[k][1]} right`+(life[k]?` (${pct(life[k][0],life[k][1])}% over ${life[k][1]} answers)`:'')).join('\n'));
+  const pers=lifeBad.filter(k=>!typeBad.includes(k));
+  if(pers.length)add('<h3>Persistent weak spots</h3><ul>'+pers.map(k=>`<li>${esc(TYPE_NAMES[k]||k)}: ${pct(life[k][0],life[k][1])}% over ${life[k][1]} answers</li>`).join('')+'</ul>',
+    '\nPersistent weak spots (all answers):\n'+pers.map(k=>`- ${TYPE_NAMES[k]||k}: ${pct(life[k][0],life[k][1])}% over ${life[k][1]} answers`).join('\n'));
+  if(weakAll)add(`<p>${weakMiss} of your ${wrongK.length} mistakes were on weak-point questions (treaties, neighbouring dates, appointments, internal organisation, budget, acronyms, founding dates).</p>`,`\n${weakMiss} of ${wrongK.length} mistakes were on weak-point questions.`);
+  if(repeat.length)add('<h3>Repeated mistakes</h3><ul>'+repeat.map(k=>{const h=st.qh[qs[k].id];return `<li>${esc(qs[k].id)}: ${esc(qs[k].question)} (wrong ${h.n-h.ok} times). Answer: ${esc(qs[k].options[qs[k].correct])}</li>`;}).join('')+'</ul>',
+    '\nRepeated mistakes:\n'+repeat.map(k=>{const h=st.qh[qs[k].id];return `- ${qs[k].id} (wrong ${h.n-h.ok} times): ${qs[k].question} → ${qs[k].options[qs[k].correct]}`;}).join('\n'));
+  L.push('\nStudy next:\n'+ul.map(u=>`- ${unitName(u)}: ${u.ids.length} mistake${u.ids.length>1?'s':''} (${u.ids.join(', ')})`).join('\n'));
+  const tips=[];if(ul[0])tips.push(`Reread ${unitName(ul[0])} in the Guide, then practise it.`);if(typeBad[0]==='dates'||lifeBad[0]==='dates')tips.push('Dates: learn signature and entry-into-force dates as pairs (e.g. Lisbon signed 13/12/2007, in force 01/12/2009).');
+  if(typeBad.includes('treaty')||lifeBad.includes('treaty'))tips.push('Treaties: for each of SEA, Maastricht, Amsterdam, Nice and Lisbon, list what it created first.');
+  if(rv)tips.push(`Run “Review mistakes”: ${rv} question${rv>1?'s':''} waiting until you get them right twice in a row.`);if(weakAll&&weakMiss*2>=wrongK.length)tips.push('Do a “Weak points” session next.');
+  add('<h3>Suggested next steps</h3><ul>'+tips.map(t=>`<li>${esc(t)}</li>`).join('')+'</ul>','\nSuggested next steps:\n'+tips.map(t=>'- '+t).join('\n'));
+  return {H,L,ul};}
+function showAnalysis(){const a=analyse(),lb=document.getElementById('lb');lb.scrollTop=0;const text=a.L.join('\n');
+  lb.innerHTML=`<div class="anl"><div class="kicker">Review</div><h2 class="prompt" style="margin-bottom:6px">${esc(TESTS[E.test].name)} · ${esc(E.title)}</h2>${a.H.join('')}
+    ${a.ul.length?`<h3>Study next</h3>${a.ul.map((u,i)=>`<div class="unitrow"><span>${esc(PARTS[u.pi].short||PARTS[u.pi].title)} · Unit ${u.ci+1} · ${esc(PARTS[u.pi].ch[u.ci].name)}<br><small style="color:var(--muted)">${u.ids.length} mistake${u.ids.length>1?'s':''}</small></span><button class="mini" data-open="${i}" type="button" style="background:#000;color:#fff;border-color:#666">Guide</button><button class="mini" data-prac="${i}" type="button" style="background:#fff;color:#000;border-color:#fff">Practise</button></div>`).join('')}`:''}</div>`;
+  lb.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>{const u=a.ul[+b.dataset.open];closeX();st.part=u.pi;save();tab='learn';renderTop();renderTabs();render();openGuide(u.pi,u.ci);});
+  lb.querySelectorAll('[data-prac]').forEach(b=>b.onclick=()=>{const u=a.ul[+b.dataset.prac];const pool=PARTS[u.pi].ch[u.ci].mems.flatMap(m=>QBM[m.id]||[]).filter(q=>q.test===E.test);
+    const ids=[...new Set(u.ids.concat(pickN(pool.filter(q=>!u.ids.includes(q.id)),Math.max(0,10-u.ids.length)).map(q=>q.id)))];startX(E.test,'practice',{ids,title:'Practice · Unit '+(u.ci+1)});});
+  foot('<div class="xnav"><button class="btn ghost" id="xback" type="button">‹ Results</button><button class="btn" id="xcp" type="button">Copy review</button></div>');
+  document.getElementById('xback').onclick=showResults;document.getElementById('xcp').onclick=()=>copyWindow('Your review',text,'Copy this to keep it or paste it into a chat with Claude.');}
+function claudePrompt(){const T=TESTS[E.test],qs=E.ids.map(id=>QB[id]),res=E.res,n=qs.length;
+  const wrongK=qs.map((_,k)=>k).filter(k=>!res[k]);
+  return `I'm preparing the ${T.name} test of the EPSO AD/427/26 (AD5) competition. Below are the questions I got wrong in a ${E.title} (${E.score}/${n}, ${pct(E.score,n)}%, time used ${mmss(E.used)}${E.mins?' of '+E.mins+':00':''}). Please analyse my mistakes: group them by pattern (treaty attribution, neighbouring dates, who proposes/appoints, numbers, acronyms, etc.), explain briefly why the correct answer is right and what I confused it with, and tell me what to study next.\n\n`+
+    `Results by ${T.chName.toLowerCase()}:\n`+Object.keys(E.byCh).map(k=>`- ${chNameX(k)}: ${E.byCh[k][0]}/${E.byCh[k][1]}`).join('\n')+
+    `\n\nResults by question type:\n`+Object.keys(E.byType).map(k=>`- ${TYPE_NAMES[k]||k}: ${E.byType[k][0]}/${E.byType[k][1]}`).join('\n')+
+    `\n\nWrong answers (${wrongK.length}):\n\n`+(wrongK.length?wrongK.map((k,i)=>{const q=qs[k];return `${i+1}. [${q.id}] ${q.question}\n`+E.ord[k].map((o,j)=>`   ${LET[j]}) ${q.options[o]}`).join('\n')+`\n   My answer: ${optLine(k,E.ans[k])}\n   Correct: ${optLine(k,q.correct)}\n   Explanation: ${q.explanation}\n   Source: ${q.source}`;}).join('\n\n'):'None.');}
+
+/* ---------- exam tab ---------- */
+function renderExamTab(v){
+  if(st.xrun&&st.xrun.end&&st.xrun.end<=Date.now()){E=loadX();if(E){openX();finishX(true);}else{delete st.xrun;save();}}
+  const test=TESTS[st.xhub]?st.xhub:'euk',T=TESTS[test],M=MODES[test],chs=T.ch,run=st.xrun;
+  st.xch=st.xch||{};const sel=chs.some(c=>c.n===st.xch[test])?st.xch[test]:(chs[0]&&chs[0].n);
+  const pool=chs.flatMap(c=>c.qs),wk=pool.filter(q=>q.weak_point).length,rv=reviewIds(test).length;
+  const hist=(st.xhist||[]).filter(h=>h.test===test).slice(0,12);
+  const chips=chs.map(c=>`<button type="button" data-c="${c.n}" aria-pressed="${c.n===sel}" title="${esc(c.title)}">${T.chName} ${c.n}</button>`).join('');
+  const chL=T.chName.toLowerCase();
+  v.innerHTML=`<h1 class="sec-h">Exam</h1>
+  <div class="seg inl" role="group" aria-label="Choose the test" id="xhub"><button type="button" data-t="euk" aria-pressed="${test==='euk'}">EU Knowledge</button><button type="button" data-t="dig" aria-pressed="${test==='dig'}">Digital Skills</button></div>
+  <p class="note">Real test: ${M.full[0]} questions in ${M.full[1]} minutes, one correct answer out of four, pass mark 50%. ${chs.length} of ${T.total} ${chL}s ready${pool.length?' ('+pool.length+' questions)':''}. Exams run in black and white and reveal nothing until you submit.</p>
+  ${run&&run.test===test?`<div class="card"><b>Exam in progress</b><p class="note">${esc(run.title)} · ${run.end?mmss(run.end-Date.now())+' left · ':''}${run.ans.filter(Boolean).length} of ${run.ids.length} answered.${run.end?' The clock keeps running while you are away.':''}</p><button class="btn" id="xres" type="button">Resume</button></div>`:''}
+  ${!chs.length?`<div class="card"><b>No questions yet</b><p class="note">${test==='dig'?'The Digital Skills question bank (DigComp 2.2) comes after EU Knowledge chapter 15. Its questions never mix with EU Knowledge.':'No chapter is ready yet.'}</p></div>`:`
+  <div class="card mode"><h3>Quick quiz</h3><div class="meta">${M.quick[0]} questions · ${M.quick[1]} min (timer optional) · one ${chL}</div><div class="chips">${chips}</div><div class="toggle"><span>Timer</span><button class="switch" id="xqt" role="switch" aria-checked="${!!st.xqt}" aria-label="Timer for the quick quiz"></button></div><div class="row2"><button class="btn" data-go="quick" type="button">Start quick quiz</button></div></div>
+  <div class="card mode"><h3>Chapter test</h3><div class="meta">${M.chapter[0]} questions · ${M.chapter[1]} min · one ${chL}</div><div class="chips">${chips}</div><div class="row2"><button class="btn" data-go="chapter" type="button">Start ${chL} test</button></div></div>
+  <div class="card mode"><h3>Weak points</h3><div class="meta">${M.weak[0]} questions · ${M.weak[1]} min · ${test==='euk'?wk+' weak-point questions':'your weakest questions'}${rv?' + '+rv+' you got wrong':''}</div><button class="btn" data-go="weak" type="button">Start weak points</button></div>
+  <div class="card mode"><h3>Full mock</h3><div class="meta">${M.full[0]} questions · ${M.full[1]} min · every ready ${chL}${test==='euk'?' · about 40% weak points':''} · no maps or portraits</div><button class="btn" data-go="full" type="button">Start full mock</button></div>
+  <div class="card mode"><h3>Review mistakes</h3><div class="meta">${rv} question${rv===1?'':'s'} answered wrong and not yet right twice in a row · no timer</div><button class="btn" data-go="review" type="button"${rv?'':' disabled'}>Start review</button></div>`}
+  <div class="card"><b>Past attempts</b>${hist.length?hist.map(h=>`<div class="row"><b style="font-weight:400">${esc(h.d)} · ${esc(h.title)}</b><span>${h.score}/${h.n} · ${pct(h.score,h.n)}% ${h.score*2>=h.n?'✓':'✗'}</span></div>`).join(''):'<p class="note">No attempts yet.</p>'}</div>`;
+  v.querySelector('#xhub').onclick=e=>{const b=e.target.closest('[data-t]');if(!b)return;st.xhub=b.dataset.t;save();render();};
+  v.querySelectorAll('.chips').forEach(g=>g.onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;st.xch[test]=+b.dataset.c;save();v.querySelectorAll('.chips [data-c]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.c===b.dataset.c)));});
+  const sw=v.querySelector('#xqt');if(sw)sw.onclick=()=>{st.xqt=!st.xqt;save();sw.setAttribute('aria-checked',String(st.xqt));};
+  v.querySelectorAll('[data-go]').forEach(b=>b.onclick=()=>{const mode=b.dataset.go,opt={ch:st.xch[test]||sel};
+    const go=()=>startX(test,mode,opt);
+    if(st.xrun)sheet(`<h3>Start a new exam?</h3><p>The exam in progress will be discarded.</p><button class="btn" id="yes" type="button">Start new exam</button><button class="btn ghost" id="no" type="button">Cancel</button>`,s=>{s.querySelector('#yes').onclick=()=>{delete st.xrun;save();go();};s.querySelector('#no').onclick=closeSheet;});else go();});
+  const rb=v.querySelector('#xres');if(rb)rb.onclick=()=>{E=loadX();if(!E){delete st.xrun;save();render();return;}openX();showX();};}
 
 /* ---------- keyboard (desktop) ---------- */
 document.addEventListener('keydown',e=>{if(E&&!E.done&&sh.hidden){
-    if(e.key==='ArrowRight'){const b=document.getElementById('xn');if(b&&b.textContent!=='Finish'){e.preventDefault();b.click();}}
+    if(e.key==='ArrowRight'){const b=document.getElementById('xn');if(b&&b.textContent!=='Submit'){e.preventDefault();b.click();}}
     else if(e.key==='ArrowLeft'){const b=document.getElementById('xp');if(b&&!b.disabled){e.preventDefault();b.click();}}
-    else if(/^[1-9]$/.test(e.key)){const b=LE.querySelectorAll('#xa .opt')[+e.key-1];if(b){e.preventDefault();b.click();}}
+    else if(/^[1-4]$/.test(e.key)){const b=LE.querySelectorAll('#xa .opt')[+e.key-1];if(b){e.preventDefault();b.click();}}
     return;}
   if(!R||!sh.hidden)return;
   if(e.key==='Enter'){const b=document.querySelector('#lf .btn:not([disabled])');if(b&&document.activeElement!==b){e.preventDefault();b.click();}return;}
@@ -637,9 +860,10 @@ document.addEventListener('keydown',e=>{if(E&&!E.done&&sh.hidden){
   if(e.key==='Escape'){e.preventDefault();askQuit();}});
 
 /* ---------- boot ---------- */
+delete st.examRun;delete st.examParts;delete st.exams;st.qh=st.qh||{};st.xch=st.xch||{};
 renderTop();renderTabs();render();
 if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost')&&!location.hostname.endsWith('claude.ai')&&!location.hostname.endsWith('claudeusercontent.com')){
   navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{if(!window.caches)return;const urls=[...new Set(Object.values(MEMPH).concat(Object.keys(PHOTO_SRC)).filter(k=>PHOTO_SRC[k]).map(phUrl))];caches.open('union-path-img-v1').then(c=>Promise.all(urls.map(u=>c.match(u).then(hit=>hit||c.add(u).catch(()=>{})))));}).catch(()=>{});}
-window.__app={st:()=>st,lessonsFor,buildItems,startLesson,startExam,buildExam,MAPS,get R(){return R;},get E(){return E;}};
+window.__app={st:()=>st,lessonsFor,buildItems,startLesson,startX,buildSet,finishX,QB,QBM,TESTS,expandAcr,MAPS,get R(){return R;},get E(){return E;}};
 })();
 </script>
