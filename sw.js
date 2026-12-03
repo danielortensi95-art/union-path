@@ -1,7 +1,7 @@
 // Union Path service worker: works offline, refreshes files in the background.
-const CORE = 'union-path-core-v2';
+const CORE = 'union-path-core-v13';
 const IMG = 'union-path-img-v1';
-const CORE_FILES = ['./', './index.html', './content.js', './manifest.webmanifest',
+const CORE_FILES = ['./', './index.html', './content.js', './map.js', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
